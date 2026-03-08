@@ -1,0 +1,206 @@
+/* ============================================
+   ESTILO: SEGURIDAD VIAL - SUPER ANIMADO
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* ---- FONDO ANIMADO ---- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    color: #f0f0f0;
+    background: linear-gradient(270deg, #0d0d0d, #1a1a00, #0d0d0d, #1a0a00);
+    background-size: 600% 600%;
+    animation: fondoVivo 10s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes fondoVivo {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ---- LÍNEAS DE CARRETERA ---- */
+body::before {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: repeating-linear-gradient(
+        90deg,
+        #ffc300 0px, #ffc300 40px,
+        transparent 40px, transparent 80px
+    );
+    animation: carretera 1s linear infinite;
+    z-index: 999;
+}
+
+@keyframes carretera {
+    from { background-position: 0px; }
+    to   { background-position: 80px; }
+}
+
+/* ---- TÍTULO ---- */
+h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #ffc300;
+    text-shadow: 0 0 10px rgba(255,195,0,0.9), 0 0 40px rgba(255,100,0,0.5);
+    margin: 0;
+    padding: 20px 10px 10px;
+    animation: parpadeoTitulo 2s ease-in-out infinite;
+}
+
+@keyframes parpadeoTitulo {
+    0%, 100% { text-shadow: 0 0 10px rgba(255,195,0,0.9), 0 0 40px rgba(255,100,0,0.5); }
+    50%       { text-shadow: 0 0 30px #fff, 0 0 60px #ffc300, 0 0 90px #ff6b00; }
+}
+
+/* ---- IMAGEN ---- */
+img {
+    display: block;
+    margin: 15px auto;
+    border: 4px solid #ffc300;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255,195,0,0.5);
+    animation: flotarImagen 3s ease-in-out infinite;
+}
+
+@keyframes flotarImagen {
+    0%, 100% { transform: translateY(0px);   box-shadow: 0 0 20px rgba(255,195,0,0.5); }
+    50%       { transform: translateY(-8px);  box-shadow: 0 15px 35px rgba(255,195,0,0.8); }
+}
+
+/* ---- PÁRRAFOS ---- */
+p {
+    max-width: 750px;
+    margin: 10px auto;
+    padding: 0 20px;
+    font-size: 0.95em;
+    line-height: 1.8;
+    color: #ddd;
+    text-align: justify;
+}
+
+/* ---- HR ---- */
+hr {
+    border: none;
+    border-top: 2px solid #ffc300;
+    margin: 12px auto;
+    max-width: 750px;
+    box-shadow: 0 0 8px rgba(255,195,0,0.6);
+    animation: brilloHR 2s ease-in-out infinite;
+}
+
+@keyframes brilloHR {
+    0%, 100% { box-shadow: 0 0 5px rgba(255,195,0,0.4); }
+    50%       { box-shadow: 0 0 20px rgba(255,195,0,1); }
+}
+
+/* ---- CONTENEDOR DE BOTONES ---- */
+a {
+    text-decoration: none;
+    display: block;
+    text-align: center;
+}
+
+/* ---- BOTONES BASE ---- */
+button {
+    display: inline-block;
+    margin: 14px 10px;
+    padding: 16px 35px;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.15em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ---- BOTÓN 1: MOTIVACIÓN 🔥 - SALTA ---- */
+a:nth-of-type(1) button {
+    background: linear-gradient(135deg, #ff6b00, #ffc300);
+    color: #000;
+    box-shadow: 0 8px 25px rgba(255,107,0,0.6);
+    animation: saltarBtn1 0.8s ease infinite;
+}
+
+@keyframes saltarBtn1 {
+    0%, 100% { transform: translateY(0)   scale(1);    box-shadow: 0 8px 25px rgba(255,107,0,0.6); }
+    30%       { transform: translateY(-18px) scale(1.05); box-shadow: 0 25px 40px rgba(255,107,0,0.8); }
+    60%       { transform: translateY(-8px)  scale(1.02); }
+}
+
+/* ---- BOTÓN 2: FORMULARIO 💯 - SALTA (desfasado) ---- */
+a:nth-of-type(2) button {
+    background: linear-gradient(135deg, #00b09b, #00e0c0);
+    color: #000;
+    box-shadow: 0 8px 25px rgba(0,176,155,0.6);
+    animation: saltarBtn2 0.8s ease 0.27s infinite;
+}
+
+@keyframes saltarBtn2 {
+    0%, 100% { transform: translateY(0)    scale(1);    box-shadow: 0 8px 25px rgba(0,176,155,0.6); }
+    30%       { transform: translateY(-18px) scale(1.05); box-shadow: 0 25px 40px rgba(0,176,155,0.9); }
+    60%       { transform: translateY(-8px)  scale(1.02); }
+}
+
+/* ---- BOTÓN 3: REGLAS - SALTA (más desfasado) ---- */
+a:nth-of-type(3) button {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(192,57,43,0.6);
+    animation: saltarBtn3 0.8s ease 0.54s infinite;
+}
+
+@keyframes saltarBtn3 {
+    0%, 100% { transform: translateY(0)    scale(1);    box-shadow: 0 8px 25px rgba(192,57,43,0.6); }
+    30%       { transform: translateY(-18px) scale(1.05); box-shadow: 0 25px 40px rgba(192,57,43,0.9); }
+    60%       { transform: translateY(-8px)  scale(1.02); }
+}
+
+/* ---- AL TOCAR: PAUSA EL SALTO Y CRECE ---- */
+button:hover, button:active {
+    animation-play-state: paused;
+    transform: scale(1.12) translateY(-5px) !important;
+    filter: brightness(1.3);
+    transition: all 0.15s ease;
+}
+
+/* ---- BRILLO DESLIZANTE ---- */
+button::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -70%;
+    width: 45%;
+    height: 200%;
+    background: rgba(255,255,255,0.3);
+    transform: skewX(-20deg);
+    animation: brilloSlide 2s ease infinite;
+}
+
+@keyframes brilloSlide {
+    0%   { left: -70%; }
+    50%  { left: 130%; }
+    100% { left: 130%; }
+}
+
+/* ---- TILE ---- */
+tile {
+    display: block;
+    background: linear-gradient(180deg, #1a1a1a, #0d0d0d);
+    border-bottom: 3px solid #ffc300;
+    padding-bottom: 10px;
+    text-align: center;
+}

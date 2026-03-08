@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="style8.css">
+<head><title>FORMULARIO</title></head>
+<body>
+<h1><marquee>FORMULARIO</marquee></h1>
+<form action="base.php" method="POST">
+
+  <center><label>APELLIDO PATERNO</label><br>
+  <input type="text" name="apellido_paterno" required></center><br>
+
+  <center><label>APELLIDO MATERNO</label><br>
+  <input type="text" name="apellido_materno" required></center><br>
+
+  <center><label>NOMBRE(S)</label><br>
+  <input type="text" name="nombres" required></center><br>
+
+  <center><label>NÚMERO DE TELÉFONO</label><br>
+  <input type="text" name="telefono" required></center><br>
+
+  <center><label>DIRECCIÓN</label><br>
+  <input type="text" name="direccion" required></center><br>
+
+  <center><label>GÉNERO</label><br>
+  <select name="genero" required>
+    <option value="">-- Selecciona --</option>
+    <option value="Masculino">Masculino</option>
+    <option value="Femenino">Femenino</option>
+    <option value="Otro">Otro</option>
+  </select></center><br>
+
+  <center><label>NOMBRE DEL TUTOR</label><br>
+  <input type="text" name="nombre_tutor" required></center><br>
+
+  <center><label>EDAD</label><br>
+  <input type="number" name="edad" required></center><br>
+
+  <center><label>FECHA DE NACIMIENTO</label><br>
+  <input type="date" name="fecha_nacimiento" required></center><br>
+
+  <center><label>MATRÍCULA</label><br>
+  <input type="text" name="matricula" required></center><br>
+
+  <center><button type="submit">ENVIAR</button></center>
+
+</form>
+</body>
+</html>

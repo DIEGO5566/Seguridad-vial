@@ -1,0 +1,95 @@
+/* Configuración General para Reglas */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Título con resplandor de advertencia */
+h3 {
+    color: #fbc02d; /* Amarillo Semáforo/Precaución */
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px rgba(251, 192, 45, 0.4);
+    animation: fadeInDown 1s ease-out;
+}
+
+/* Diseño de la Lista */
+ul {
+    list-style: none; /* Quitamos los puntos aburridos */
+    padding: 0;
+    max-width: 500px;
+}
+
+li {
+    background: rgba(251, 192, 45, 0.1);
+    border-left: 5px solid #fbc02d;
+    margin: 15px 0;
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    border-radius: 0 10px 10px 0;
+    transition: all 0.3s ease;
+    opacity: 0; /* Para la animación de entrada */
+    animation: slideIn 0.5s forwards;
+}
+
+/* Animación escalonada para que las reglas aparezcan una por una */
+li:nth-child(1) { animation-delay: 0.2s; }
+li:nth-child(2) { animation-delay: 0.4s; }
+li:nth-child(3) { animation-delay: 0.6s; }
+li:nth-child(4) { animation-delay: 0.8s; }
+li:nth-child(5) { animation-delay: 1.0s; }
+li:nth-child(6) { animation-delay: 1.2s; }
+
+li:hover {
+    background: rgba(251, 192, 45, 0.2);
+    transform: translateX(10px);
+    box-shadow: -5px 0 15px rgba(251, 192, 45, 0.3);
+}
+
+/* Botón de Regreso (Estilo Semáforo Amarillo/Naranja) */
+button {
+    background: linear-gradient(45deg, #fbc02d, #f57f17);
+    color: #000;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    font-weight: 900;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    animation: bounce 2s infinite; /* El rebote que pediste */
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+    box-shadow: 0 15px 30px rgba(251, 192, 45, 0.4);
+}
+
+/* --- ANIMACIONES --- */
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-15px);}
+    60% {transform: translateY(-7px);}
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

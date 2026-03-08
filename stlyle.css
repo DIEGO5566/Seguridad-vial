@@ -1,0 +1,114 @@
+/* Configuracion General */
+body {
+    background-color: #121212; /* Fondo oscuro elegante */
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Diseño de Título (Marquee) */
+h1 {
+    color: #fbc02d; /* Amarillo semáforo para el título */
+    text-shadow: 2px 2px 10px rgba(251, 192, 45, 0.5);
+    font-size: 2.5rem;
+    width: 100%;
+}
+
+/* Diseño de la Imagen con animación de entrada */
+img {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 3px solid #fbc02d; /* Borde amarillo */
+    transition: transform 0.3s ease;
+    animation: fadeIn 2s ease-in-out;
+    object-fit: cover;
+    margin: 20px 0;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Párrafos y Texto */
+p {
+    max-width: 800px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    font-size: 1.1rem;
+    transition: background 0.3s;
+}
+
+p:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Líneas Decorativas (HR) */
+hr {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #fbc02d, transparent); /* Línea amarilla */
+    margin: 15px 0;
+}
+
+/* Estilo Base para Botones (con Efecto de Rebote) */
+button {
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin: 20px 0;
+    animation: bounce 2s infinite; /* Animación de rebote constante */
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* --- COLORES DE SEMÁFORO --- */
+
+/* Primer botón (index2.html) - VERDE SIGA */
+a[href="index2.html"] button {
+    background: linear-gradient(45deg, #2ecc71, #27ae60);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+}
+
+a[href="index2.html"] button:hover {
+    box-shadow: 0 8px 25px rgba(46, 204, 113, 0.6);
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+}
+
+/* Segundo botón (reglas.html) - ROJO ALTO */
+a[href="reglas.html"] button {
+    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+a[href="reglas.html"] button:hover {
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.6);
+    background: linear-gradient(45deg, #c0392b, #e74c3c);
+}
+
+/* Animaciones */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

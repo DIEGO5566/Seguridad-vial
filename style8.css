@@ -1,0 +1,156 @@
+/* ============================================
+   ESTILOS FORMULARIO DE REGISTRO
+   ============================================ */
+
+/* Importar fuente */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Fondo animado */
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    background-size: 400% 400%;
+    animation: fondoAnimado 8s ease infinite;
+}
+
+@keyframes fondoAnimado {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 700;
+    color: transparent;
+    background: linear-gradient(90deg, #e94560, #0f3460, #e94560);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: colorTitulo 3s linear infinite;
+    text-shadow: none;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+@keyframes colorTitulo {
+    0%   { background-position: 0%; }
+    100% { background-position: 200%; }
+}
+
+/* Caja del formulario */
+form {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Grupos de campo */
+center {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    color: #a0c4ff;
+    font-size: 0.78em;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+/* Inputs y Select */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 90%;
+    padding: 12px 15px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 0.95em;
+    font-family: 'Poppins', Arial, sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #e94560;
+    background: rgba(233, 69, 96, 0.1);
+    box-shadow: 0 0 15px rgba(233, 69, 96, 0.3);
+    transform: scale(1.02);
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.3);
+}
+
+/* Opciones del select */
+select option {
+    background: #1a1a2e;
+    color: white;
+}
+
+/* Botón enviar */
+button[type="submit"] {
+    display: block;
+    width: 60%;
+    margin: 20px auto 0;
+    padding: 14px;
+    background: linear-gradient(90deg, #e94560, #c62a47);
+    color: white;
+    font-size: 1em;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(233, 69, 96, 0.4);
+    animation: pulsarBoton 2s ease infinite;
+}
+
+@keyframes pulsarBoton {
+    0%, 100% { box-shadow: 0 5px 20px rgba(233, 69, 96, 0.4); }
+    50%       { box-shadow: 0 5px 35px rgba(233, 69, 96, 0.8); }
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: linear-gradient(90deg, #ff6b6b, #e94560);
+}
+
+button[type="submit"]:active {
+    transform: scale(0.97);
+}
+
+/* Color del calendario */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
